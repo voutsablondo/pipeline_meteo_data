@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Données lourdes (non versionnées)
 ../data/
 
@@ -8,3 +9,21 @@
 
 # Dossiers de travail intermédiaires
 ancien/
+=======
+# Node rules:
+## Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+## Dependency directory
+## Commenting this out is preferred by some people, see
+## https://docs.npmjs.com/misc/faq#should-i-check-my-node_modules-folder-into-git
+node_modules
+
+# Book build output
+_book
+
+# eBook build output
+*.epub
+*.mobi
+*.pdf
+>>>>>>> ec9a6b9a5a0f002772ed9a131522821dafaeac37
