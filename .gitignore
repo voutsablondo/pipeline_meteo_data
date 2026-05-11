@@ -1,0 +1,10 @@
+# Données lourdes (non versionnées)
+../data/
+
+# Fichiers R temporaires
+.Rhistory
+.RData
+.Rproj.user/
+
+# Dossiers de travail intermédiaires
+ancien/
